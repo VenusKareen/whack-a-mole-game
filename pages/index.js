@@ -20,8 +20,6 @@ export default function Home() {
     <div style={{ textAlign: "center", padding: "2rem" }}>
       <h1> Whack-a-Mole</h1>
       {!isPlaying ? (
-        <>
-          <p>Click Start to begin!</p>
           <button
             onClick={startGame}
             style={{ padding: "1rem 2rem", fontSize: "1.2rem" }}
